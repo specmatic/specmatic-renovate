@@ -2,11 +2,10 @@ name: Run Renovate Bot - Main Repos
 
 on:
   schedule:
-    - cron: '0 0 * * MON,THU'
+    - cron: '30 18 * * SAT,WED'
   workflow_dispatch:
 
 jobs:
-
   renovate-main-repos:
     runs-on: ubuntu-latest
     steps:
